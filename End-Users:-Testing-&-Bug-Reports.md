@@ -1,4 +1,4 @@
-# Testing/Feedbacl
+# Testing/Feedback
 
 If you are a Steam user and enjoy gaming and take interest in this project, we could really use your help testing new features, and changes, and getting feedback.
 
