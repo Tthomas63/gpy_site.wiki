@@ -1,11 +1,14 @@
+# G-Py Documentation/Wiki
 Welcome to the G-Py Project Wiki: Here you will be able to find documentation as I continue to update and develop this project:
 
 The following categories will be implemented soon:
 
-- End-Users:
+## End-Users:
 
-- Instance-Hosters:
+## Instance-Hosters:
 
-- Developers:
+## Developers:
+
+ - [Github Labels](https://github.com/Tthomas63/gpy_site/wiki/Developers:-Github-Labels)
 
 I plan to keep this documentation well enough up to date, and very verbosely detailed such that any type of user ending up here, should be able to answer their own questions, or have a better idea of the context and what resources/info they need! 
