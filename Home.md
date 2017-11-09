@@ -1,0 +1,11 @@
+Welcome to the G-Py Project Wiki: Here you will be able to find documentation as I continue to update and develop this project:
+
+The following categories will be implemented soon:
+
+- End-Users:
+
+- Instance-Hosters:
+
+- Developers:
+
+I plan to keep this documentation well enough up to date, and very verbosely detailed such that any type of user ending up here, should be able to answer their own questions, or have a better idea of the context and what resources/info they need! 
