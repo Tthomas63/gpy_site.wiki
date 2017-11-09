@@ -30,4 +30,7 @@ This wiki page details each label on this github repo, and its purpose or what i
 | `dependency`            	| Designates a change that modifies requirements/dependencies for the project.                                            	|
 | `API`                   	| Designates a modification to the API. ( Self implemented, or third-party )                                              	|
 | `storage`               	| Designates a change or modification in file-storage/file-storage handling.                                              	|
-
+| `project management`    	| Designates an issue relating to structuring/managing progress/work on the project.                                      	|
+| `other`                 	| Designates an issue which does not fit a category/label.                                                                	|
+| `abstract`              	| Designates the solution to an issue seems to favor abstraction/OOP principles or will require it.                       	|
+| `de-abstract`           	| Designates code confusion due to over abstraction. Will probably involve procedural programming concepts.               	|
