@@ -5,6 +5,8 @@ The following categories will be implemented soon:
 
 ## End-Users:
 
+- [Creating Bug Reports and Testing](https://github.com/Tthomas63/gpy_site/wiki/End-Users:-Testing-&-Bug-Reports)
+
 ## Instance-Hosters:
 
 ## Developers:
