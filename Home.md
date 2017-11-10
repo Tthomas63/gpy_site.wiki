@@ -9,6 +9,8 @@ The following categories will be implemented soon:
 
 ## Instance-Hosters:
 
+- Documentation on this will become available during build up to a stable release
+
 ## Developers:
 
  - [Creating Bug Reports](https://github.com/Tthomas63/gpy_site/wiki/End-Users:-Testing-&-Bug-Reports#bug-report) - Some details about forking/pull requests. Fork/Pull Request page Coming soon.
