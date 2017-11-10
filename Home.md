@@ -13,7 +13,9 @@ The following categories will be implemented soon:
 
 ## Developers:
 
- - [Creating Bug Reports](https://github.com/Tthomas63/gpy_site/wiki/End-Users:-Testing-&-Bug-Reports#bug-report) - Some details about forking/pull requests. Fork/Pull Request page Coming soon.
+ - [Creating Bug Reports](https://github.com/Tthomas63/gpy_site/wiki/End-Users:-Testing-&-Bug-Reports#bug-report)
+
+- [Forking and Creating Pull-Requests](https://github.com/Tthomas63/gpy_site/wiki/Developers:-Pull-Requests-&-Forking)
 
  - [Github Labels](https://github.com/Tthomas63/gpy_site/wiki/Developers:-Github-Labels)
 
