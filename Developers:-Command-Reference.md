@@ -101,9 +101,10 @@ optional arguments:
                         schema matches your initial migration before using
                         this flag. Django will only check for an existing
                         table name.
-  --run-syncdb          Creates tables for apps without migrations.```
+  --run-syncdb          Creates tables for apps without migrations.
+```
 
-
+---
 
 makemigrations `--help`:
 ```Creates new migration(s) for apps.
@@ -138,6 +139,7 @@ optional arguments:
                         migrations are found. Deprecated, use the --check
                         option instead.
   --check               Exit with a non-zero status if model changes are
-                        missing migrations.```
+                        missing migrations.
+```
 
 
