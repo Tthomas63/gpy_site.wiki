@@ -14,8 +14,8 @@ Feedback/Ideas is probably the most important contribution you could make at thi
 
 When submitting a bug report:
  - Please, Please, Please: 
-  * Prefix the title with: `USER-BUG:`, `DEVELOPER-BUG:`, or `HOST-BUG:` depending on what kind of user you are
-  * Label with the applicable matching tag: `<user_type>-BUG`
+  * Prefix the title with: `USER BUG:`, `DEVELOPER BUG:`, or `HOST BUG:` depending on what kind of user you are
+  * Label with the applicable matching tag: `<user-type> BUG`
   * Include screenshots, comments, description, video, etc describing the behavior leading up to the problem, the actual point of failure, and the behavior after the bug. If available also include tracebacks, related variable information, etc. 
   * If we are able to reproduce the bug, the `re-produceable` tag will be applied, and we will work on a fix.
   * If we are not able to reproduce, we will comment on the issue asking for more feedback/info/details. If we are still unable to reproduce, the issue will be moved to back-log/closed.
