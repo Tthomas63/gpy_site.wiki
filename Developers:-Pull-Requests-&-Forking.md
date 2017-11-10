@@ -1,3 +1,8 @@
+# Please review:
+- [Google: Python Style Guide](https://google.github.io/styleguide/pyguide.html)
+- [Google: Javascript Style Guide](https://google.github.io/styleguide/jsguide.html)
+- [Google: HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
+
 # Forking
 Forking of this repo is allowed, and highly encouraged. The only thing I ask you do is give credit to me as the original author/designer. That being said though, if you make some absolutely fantastic changes and would like to create a formatted pull request, I will gladly give you credit for features where it is due!
 
