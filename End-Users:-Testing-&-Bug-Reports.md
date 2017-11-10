@@ -22,7 +22,7 @@ When submitting a bug report:
  - Please, Please, Please: 
     * Prefix the title with: `USER BUG:`, `DEVELOPER BUG:`, or `HOST BUG:` depending on what kind of user you 
     are
-    * Label with the applicable matching tag: `<user-type> BUG`
+    * Label with the applicable matching tag: `<user-type> BUG` and any others that apply.
     * Include screenshots, comments, description, video, etc describing the behavior leading up to the problem, 
     the actual point of failure, and the behavior after the bug. If available also include tracebacks, related 
     variable information, etc. 
