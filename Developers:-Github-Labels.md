@@ -48,4 +48,4 @@ This wiki page details each label on this github repo, and its purpose or what i
 | `host suggestion`        	| Designates a suggestion from an instance hoster.                                                                        	| 
 | `review`                	| Designates something marked for review/QA                                                                                                                        	|
 | `detailed code analysis`   	| Designates an issue that requires detailed code walk-through and review.                                                                                                                        	|
-|                          	|                                                                                                                         	|
+| `tests`                      	| Designates an issue that requires adding/modifying tests                                                                                                                        	|
