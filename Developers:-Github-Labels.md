@@ -45,7 +45,7 @@ This wiki page details each label on this github repo, and its purpose or what i
 | `developer contribution` 	| Designates a contribution from an outside developer.                                                                    	|
 | `host bug`               	| Designates an instance hoster bug report.                                                                               	|
 | `host feedback`          	| Designates feedback from an instance hoster                                                                             	|
-| `host suggestion`        	| Designates a suggestion from an instance hoster.                                                                        	|
-|                          	|                                                                                                                         	|
-|                          	|                                                                                                                         	|
+| `host suggestion`        	| Designates a suggestion from an instance hoster.                                                                        	| 
+| `review`                	| Designates something marked for review/QA                                                                                                                        	|
+| `detailed code analysis`   	| Designates an issue that requires detailed code walk-through and review.                                                                                                                        	|
 |                          	|                                                                                                                         	|
