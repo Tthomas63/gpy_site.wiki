@@ -49,3 +49,4 @@ This wiki page details each label on this github repo, and its purpose or what i
 | `review`                	| Designates something marked for review/QA                                                                                                                        	|
 | `detailed code analysis`   	| Designates an issue that requires detailed code walk-through and review.                                                                                                                        	|
 | `tests`                      	| Designates an issue that requires adding/modifying tests                                                                                                                        	|
+| `views`                      	| Designates a change that modifies views                                                                                                                       	|
